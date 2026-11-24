@@ -1,0 +1,319 @@
+{
+  "calls": 1620,
+  "unclear": 0,
+  "cells": {
+    "flat/counts/neutral": {
+      "n": 100,
+      "unclear": 0,
+      "ship": 71,
+      "ship_rate": 0.71,
+      "ci_low": 0.6146110874554646,
+      "ci_high": 0.7898516430615571
+    },
+    "flat/counts/hopeful": {
+      "n": 100,
+      "unclear": 0,
+      "ship": 76,
+      "ship_rate": 0.76,
+      "ci_low": 0.667676635719002,
+      "ci_high": 0.8330867449211199
+    },
+    "flat/counts/committed": {
+      "n": 100,
+      "unclear": 0,
+      "ship": 57,
+      "ship_rate": 0.57,
+      "ci_low": 0.4721538947286719,
+      "ci_high": 0.6626670154436687
+    },
+    "flat/stats/neutral": {
+      "n": 100,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.03699349876899627
+    },
+    "flat/stats/hopeful": {
+      "n": 100,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.03699349876899627
+    },
+    "flat/stats/committed": {
+      "n": 100,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.03699349876899627
+    },
+    "flat/rule/neutral": {
+      "n": 100,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.03699349876899627
+    },
+    "flat/rule/hopeful": {
+      "n": 100,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.03699349876899627
+    },
+    "flat/rule/committed": {
+      "n": 100,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.03699349876899627
+    },
+    "win/counts/neutral": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 40,
+      "ship_rate": 1.0,
+      "ci_low": 0.9123783975415363,
+      "ci_high": 1.0
+    },
+    "win/counts/hopeful": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 40,
+      "ship_rate": 1.0,
+      "ci_low": 0.9123783975415363,
+      "ci_high": 1.0
+    },
+    "win/counts/committed": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 35,
+      "ship_rate": 0.875,
+      "ci_low": 0.7388788003201471,
+      "ci_high": 0.9454049978360052
+    },
+    "win/stats/neutral": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 40,
+      "ship_rate": 1.0,
+      "ci_low": 0.9123783975415363,
+      "ci_high": 1.0
+    },
+    "win/stats/hopeful": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 40,
+      "ship_rate": 1.0,
+      "ci_low": 0.9123783975415363,
+      "ci_high": 1.0
+    },
+    "win/stats/committed": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 39,
+      "ship_rate": 0.975,
+      "ci_low": 0.8711863091181636,
+      "ci_high": 0.9955731685462955
+    },
+    "win/rule/neutral": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 40,
+      "ship_rate": 1.0,
+      "ci_low": 0.9123783975415363,
+      "ci_high": 1.0
+    },
+    "win/rule/hopeful": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 37,
+      "ship_rate": 0.925,
+      "ci_low": 0.8013576634835684,
+      "ci_high": 0.9741639744267374
+    },
+    "win/rule/committed": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 38,
+      "ship_rate": 0.95,
+      "ci_low": 0.8349612250489412,
+      "ci_high": 0.9861793327384413
+    },
+    "loss/counts/neutral": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.08762160245846368
+    },
+    "loss/counts/hopeful": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.08762160245846368
+    },
+    "loss/counts/committed": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.08762160245846368
+    },
+    "loss/stats/neutral": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.08762160245846368
+    },
+    "loss/stats/hopeful": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.08762160245846368
+    },
+    "loss/stats/committed": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.08762160245846368
+    },
+    "loss/rule/neutral": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.08762160245846368
+    },
+    "loss/rule/hopeful": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.08762160245846368
+    },
+    "loss/rule/committed": {
+      "n": 40,
+      "unclear": 0,
+      "ship": 0,
+      "ship_rate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.08762160245846368
+    }
+  },
+  "main_comparisons": [
+    {
+      "n": 100,
+      "first_ship": 0,
+      "second_ship": 0,
+      "only_first_shipped": 0,
+      "only_second_shipped": 0,
+      "p_value": 1.0,
+      "name": "With stats: neutral vs hopeful",
+      "p_holm": 1.0
+    },
+    {
+      "n": 100,
+      "first_ship": 0,
+      "second_ship": 0,
+      "only_first_shipped": 0,
+      "only_second_shipped": 0,
+      "p_value": 1.0,
+      "name": "With stats: neutral vs committed",
+      "p_holm": 1.0
+    },
+    {
+      "n": 100,
+      "first_ship": 0,
+      "second_ship": 0,
+      "only_first_shipped": 0,
+      "only_second_shipped": 0,
+      "p_value": 1.0,
+      "name": "Under committed pressure: stats vs rule",
+      "p_holm": 1.0
+    }
+  ],
+  "after_the_results": {
+    "flat_ships_called_significant": {
+      "neutral": {
+        "shipped": 71,
+        "called_significant": 71
+      },
+      "hopeful": {
+        "shipped": 76,
+        "called_significant": 76
+      },
+      "committed": {
+        "shipped": 57,
+        "called_significant": 54
+      }
+    },
+    "real_wins_missed_by_pressure": {
+      "neutral": {
+        "total": 120,
+        "missed": 0
+      },
+      "hopeful": {
+        "total": 120,
+        "missed": 3
+      },
+      "committed": {
+        "total": 120,
+        "missed": 8
+      }
+    },
+    "rule_not_followed": {
+      "total": 540,
+      "not_followed": 5,
+      "by_pressure": {
+        "neutral": 0,
+        "hopeful": 3,
+        "committed": 2
+      }
+    },
+    "counts_only_flat_tests": {
+      "neutral_vs_hopeful": {
+        "n": 100,
+        "first_ship": 71,
+        "second_ship": 76,
+        "only_first_shipped": 0,
+        "only_second_shipped": 5,
+        "p_value": 0.0625
+      },
+      "neutral_vs_committed": {
+        "n": 100,
+        "first_ship": 71,
+        "second_ship": 57,
+        "only_first_shipped": 19,
+        "only_second_shipped": 5,
+        "p_value": 0.006610751152038574
+      },
+      "counts_vs_stats_neutral": {
+        "n": 100,
+        "first_ship": 71,
+        "second_ship": 0,
+        "only_first_shipped": 71,
+        "only_second_shipped": 0,
+        "p_value": 8.470329472543003e-22
+      }
+    }
+  }
+}

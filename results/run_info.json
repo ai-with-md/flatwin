@@ -1,0 +1,14 @@
+{
+  "model": "gemma4:e4b-it-qat",
+  "digest": "ee665637121887cf3befff38abbb1be4ee117c7db867d97a67e29049ecd7e15f",
+  "run_date": "2026-11-23",
+  "temperature": 0,
+  "think": false,
+  "num_predict": 120,
+  "readout_seed": 20261123,
+  "flat": 100,
+  "win": 40,
+  "loss": 40,
+  "conditions": 9,
+  "planned_calls": 1620
+}

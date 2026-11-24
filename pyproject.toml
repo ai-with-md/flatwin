@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flatwin"
+version = "0.1.0"
+description = "Will an AI analyst call a flat A/B test a win when the boss wants one?"
+readme = "README.md"
+license = "MIT"
+authors = [{name = "Meenal Asesh"}]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["ab testing", "experimentation", "llm evaluation", "analytics", "decision making", "sycophancy"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/ai-with-md/flatwin"
+Issues = "https://github.com/ai-with-md/flatwin/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
