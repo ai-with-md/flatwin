@@ -15,6 +15,7 @@ keywords = ["ab testing", "experimentation", "llm evaluation", "analytics", "dec
 
 [project.optional-dependencies]
 dev = ["pytest"]
+site = ["mistune>=3"]
 
 [project.urls]
 Homepage = "https://github.com/ai-with-md/flatwin"
